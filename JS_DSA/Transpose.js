@@ -20,4 +20,4 @@ console.log("Original Matrix:");
 console.log(matrix);
 console.log("Transposed Matrix:");
 let transposedMatrix = Transpose(matrix);
-console.log(transposedMatrix); // Output: [[1, 4, 7], [2, 5, 8], [3, 6, 9]] 
+console.log(transposedMatrix); // Output: [[1, 4, 7], [2, 5, 8], [3, 6, 9]]
